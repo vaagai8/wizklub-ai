@@ -268,5 +268,3 @@ href='data:image/jpeg;base64,{result}'>
 </html>
 """
 
-if __name__ == "__main__":
-    app.run()
